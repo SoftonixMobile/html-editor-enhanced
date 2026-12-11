@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:collection';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:html_editor_enhanced/html_editor.dart';
 
 /// Options that modify the editor and its behavior
@@ -10,6 +10,7 @@ class HtmlEditorOptions {
   const HtmlEditorOptions({
     this.autoAdjustHeight = true,
     this.androidUseHybridComposition = true,
+    this.allowsInlineMediaPlayback = true,
     this.adjustHeightForKeyboard = true,
     this.characterLimit,
     this.customOptions = '',
@@ -39,6 +40,13 @@ class HtmlEditorOptions {
   ///
   /// The recommended value is `true`.
   final bool androidUseHybridComposition;
+
+  /// iOS only. Lets `<video>` elements play inline in the editor instead of
+  /// in the native fullscreen player. iOS reads this value only when it
+  /// creates the webview, so a change after creation has no effect.
+  ///
+  /// The default value is true.
+  final bool allowsInlineMediaPlayback;
 
   /// The editor will automatically adjust its height once the page is loaded to
   /// ensure there is no vertical scrolling or empty space. It will only perform
