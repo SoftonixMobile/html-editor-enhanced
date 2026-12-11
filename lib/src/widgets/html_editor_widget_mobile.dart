@@ -150,6 +150,8 @@ class _HtmlEditorWidgetMobileState extends State<HtmlEditorWidget> {
                     useHybridComposition:
                         widget.htmlEditorOptions.androidUseHybridComposition,
                     loadWithOverviewMode: true,
+                    allowsInlineMediaPlayback:
+                        widget.htmlEditorOptions.allowsInlineMediaPlayback,
                   ),
                   initialUserScripts:
                       widget.htmlEditorOptions.mobileInitialScripts
